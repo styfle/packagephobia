@@ -26,6 +26,7 @@
     "@types/node": "^26.6.11",
     "@types/react": "^18.2.79",
     "@types/react-dom": "^18.2.25",
+    "@types/redis-errors": "^1.2.3",
     "@types/semver": "^7.7.1",
     "prettier": "^3.10.1",
     "turbo": "^2.11.13",
