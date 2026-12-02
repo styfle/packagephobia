@@ -2,7 +2,7 @@
   "name": "packagephobia",
   "private": true,
   "engines": {
-    "node": "24.x"
+    "node": "26.x"
   },
   "scripts": {
     "prettier": "prettier \"./**/*.ts\" \"./**/*.tsx\" --write",
@@ -14,22 +14,23 @@
   "author": "styfle",
   "license": "MIT",
   "dependencies": {
-    "badgen": "^3.2.3",
-    "ioredis": "^5.10.0",
-    "lru-cache": "^11.2.6",
-    "npm": "^11.19.1",
-    "react": "^18.3.0",
-    "react-dom": "^18.3.0",
-    "semver": "^7.7.4"
+    "badgen": "^3.3.2",
+    "ioredis": "^6.1.0",
+    "lru-cache": "^11.5.4",
+    "npm": "^12.2.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "semver": "^7.8.6"
   },
   "devDependencies": {
-    "@types/node": "^22.19.7",
+    "@types/node": "^26.6.11",
     "@types/react": "^18.2.79",
     "@types/react-dom": "^18.2.25",
+    "@types/redis-errors": "^1.2.3",
     "@types/semver": "^7.7.1",
-    "prettier": "^3.8.1",
+    "prettier": "^3.10.1",
     "turbo": "^2.11.13",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   },
-  "packageManager": "npm@11.17.0"
+  "packageManager": "npm@12.2.3"
 }
