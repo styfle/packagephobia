@@ -6,7 +6,6 @@
       "tags": ["ci"]
     },
     "test": {
-      "dependsOn": ["lint"],
       "cache": false,
       "tags": ["ci"]
     }
